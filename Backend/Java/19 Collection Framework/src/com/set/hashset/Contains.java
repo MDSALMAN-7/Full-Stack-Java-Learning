@@ -10,12 +10,14 @@ public class Contains {
 		numbers.add(9);
 		numbers.add(3);
 		
-		for(int i=0; i<=10;i++) {
-			if(numbers.contains(i)) {
-				System.out.println(i+" was found in the set");
-			}else {
-				System.out.println(i+ " was not found in the set");
-			}
-		}
+//		for(int i=0; i<=10;i++) {
+//			if(numbers.contains(i)) {
+//				System.out.println(i+" was found in the set");
+//			}else {
+//				System.out.println(i+ " was not found in the set");
+//			}
+//		}
+		
+		
 	}
 }
